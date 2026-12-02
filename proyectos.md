@@ -34,10 +34,34 @@ float calcularHuella(struct Habitos h){
 
 ## Matemáticas Discretas
 
-### Recetario inteligente
+### Sistema Recomendador de Recetas Mexicanas con Gestión de Caducidad
 
-Aplicación web que administra los productos del refrigerador y la alacena, avisa qué está por caducar y sugiere recetas con lo que hay disponible. También arma un menú de varios días en el que cada receta usa ingredientes de la anterior para aprovechar lo que sobra.
+Proyecto final en equipo con Ángel Núñez Zamudio y Nayib Alexis Toriz Alva. Es un sistema que reduce el desperdicio de alimentos en casa: el usuario registra lo que tiene en el refrigerador y la alacena con sus fechas de compra, y la aplicación recomienda recetas mexicanas que se pueden preparar, dando prioridad a los ingredientes que están por caducar. También arma menús de varios días en los que cada receta aprovecha ingredientes de la anterior.
 
-Se utilizan conceptos como lógica y grafos bipartidos en toma de decisiones.
+**Conceptos de matemáticas discretas aplicados:**
+
+- **Teoría de grafos:** las recetas y los ingredientes se modelan como un grafo bipartito de 579 nodos y 2,569 aristas (51 ingredientes y 528 recetas), verificado como bipartito y conexo.
+- **Lógica proposicional:** una receta es factible solo si todos sus ingredientes están disponibles. Los ingredientes de la despensa básica (sal, aceite, agua, etc.) se asumen siempre verdaderos.
+- **Conjuntos y distancia de Jaccard:** mide qué tan parecidas son dos recetas según los ingredientes que comparten.
+- **Algoritmo de Kruskal (Union-Find):** obtiene el árbol de expansión mínima y agrupa las recetas en 39 grupos culinarios.
+- **Algoritmo de Dijkstra:** encuentra la cadena óptima de recetas para planear menús de varios días.
+- **Árbol de decisión (Machine Learning):** clasifica las recetas por tipo de platillo, con una exactitud de 0.684 en el conjunto de prueba.
+
+**Tecnologías:** Python (pandas, NetworkX, scikit-learn) para el análisis, y HTML, CSS, Bootstrap y JavaScript para la aplicación web, desplegada en Netlify.
+
+**Fragmento de la lógica (urgencia de caducidad):**
+
+```text
+Función calcularUrgencia(fecha_compra, vida_util, ajuste_dias, hoy)
+    fecha_caducidad = fecha_compra + (vida_util + ajuste_dias) días
+    d = (fecha_caducidad - hoy) en días
+    Si d < 0 → estado = "caducado", w = 0
+    Si d <= 2 → estado = "urgente"
+    Si d <= 7 → estado = "pronto"
+    Si no → estado = "en buen estado"
+    w = 1 / (1 + d)
+```
 
 [Abrir el Recetario inteligente](https://recetario-ibero.netlify.app/)
+
+[Ver documentación completa en PDF]({{ "/Proyecto Final Logica Documentacion Final.pdf" | relative_url }})
