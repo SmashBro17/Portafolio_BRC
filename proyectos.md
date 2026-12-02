@@ -30,7 +30,7 @@ float calcularHuella(struct Habitos h){
 }
 ```
 
-[Ver documentación completa en PDF]({{ "/Proyecto Final Documentación.pdf" | relative_url }})
+[Ver documentación completa en PDF]({{ "/Proyecto Final Ecoahorro.docx.pdf" | relative_url }})
 
 ## Matemáticas Discretas
 
