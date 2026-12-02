@@ -64,4 +64,4 @@ Función calcularUrgencia(fecha_compra, vida_util, ajuste_dias, hoy)
 
 [Abrir el Recetario inteligente](https://recetario-ibero.netlify.app/)
 
-[Ver documentación completa en PDF]({{ "/Proyecto Final Logica Documentacion Final.pdf" | relative_url }})
+[Ver documentación completa en PDF]({{ "/Proyecto Final Logica Documentacion Final.docx.pdf" | relative_url }})
