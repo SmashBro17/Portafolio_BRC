@@ -6,7 +6,7 @@ nav_order: 1
 
 # Bernardo Ruelas Cuevas
 
-![Foto de Bernardo]({{ "/foto.jpeg" | relative_url }}){: width="200" }
+![Foto de Bernardo]({{ "/foto.jpg" | relative_url }}){: width="200" }
 
 ## Biografía
 
