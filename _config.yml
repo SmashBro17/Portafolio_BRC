@@ -19,7 +19,7 @@ just_the_docs:
   # incluir CSS adicional
   custom_css:
     - "assets/css/custom.css"
-  footer_content: Bernardo ruelas
+  footer_content: Bernardo Ruelas
 
 search_enabled: true
 search:
